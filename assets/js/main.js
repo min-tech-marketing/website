@@ -138,4 +138,26 @@
   observer.observe(panel);
 })();
 
+/* Industries Served dropdown: opens on hover on desktop (CSS), and on click everywhere for touch and keyboard */
+(function () {
+  var drop = document.querySelector('.nav__drop');
+  if (!drop) return;
+  var toggle = drop.querySelector('.nav__drop-toggle');
+
+  function setOpen(open) {
+    drop.classList.toggle('is-open', open);
+    toggle.setAttribute('aria-expanded', String(open));
+  }
+
+  toggle.addEventListener('click', function () { setOpen(!drop.classList.contains('is-open')); });
+  document.addEventListener('click', function (e) { if (!drop.contains(e.target)) setOpen(false); });
+  drop.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && drop.classList.contains('is-open')) {
+      e.stopPropagation();
+      setOpen(false);
+      toggle.focus();
+    }
+  });
+})();
+
 document.querySelectorAll('#year').forEach(function (el) { el.textContent = new Date().getFullYear(); });

@@ -89,7 +89,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/styles.css?v=25">
+<link rel="stylesheet" href="assets/css/styles.css?v=26">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
@@ -136,6 +136,21 @@
       <nav class="site-nav" id="site-nav" aria-label="Main">
         <ul class="nav__list">
           <li><a href="#services">Our Services</a></li>
+          <li class="nav__drop">
+            <button class="nav__drop-toggle" type="button" aria-expanded="false" aria-controls="nav-industries">Industries Served<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <div class="nav__panel" id="nav-industries">
+              <ul>
+                <li><a href="/industries/automotive.html"><span class="nav__panel-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg></span>Automotive</a></li>
+                <li><a href="/industries/consumer-goods.html"><span class="nav__panel-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><path d="m3.3 7 7.7 4.7a2 2 0 0 0 2 0L20.7 7"/><path d="m7.5 4.27 9 5.15"/></svg></span>Consumer Goods &amp; Personal Care</a></li>
+                <li><a href="/industries/food-beverage-packaging.html"><span class="nav__panel-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2h8"/><path d="M9 2v2.8a4 4 0 0 1-.67 2.2l-.66 1A4 4 0 0 0 7 10.2V20a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-9.8a4 4 0 0 0-.67-2.2l-.66-1A4 4 0 0 1 15 4.8V2"/><path d="M7 15a6.5 6.5 0 0 1 5 0 6.5 6.5 0 0 0 5 0"/></svg></span>Food, Beverage &amp; Packaging</a></li>
+                <li><a href="/industries/plastics-processing.html"><span class="nav__panel-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 20a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8l-7 5V8l-7 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M17 18h1M12 18h1M7 18h1"/></svg></span>Plastics Processors &amp; Moulders</a></li>
+                <li><a href="/industries/electronics-media.html"><span class="nav__panel-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M6 12c0-1.7.7-3.2 1.8-4.2"/><circle cx="12" cy="12" r="2"/><path d="M18 12c0 1.7-.7 3.2-1.8 4.2"/></svg></span>Electronics &amp; Media</a></li>
+                <li><a href="/industries/retail-brand-owners.html"><span class="nav__panel-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></span>Retail &amp; Brand Owners</a></li>
+                <li><a href="/industries/warehousing-distribution.html"><span class="nav__panel-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 8.35V20a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8.35A2 2 0 0 1 3.26 6.5l8-3.2a2 2 0 0 1 1.48 0l8 3.2A2 2 0 0 1 22 8.35Z"/><path d="M6 18h12M6 14h12"/><path d="M6 22V10h12v12"/></svg></span>Warehousing &amp; Distribution</a></li>
+              </ul>
+              <a class="nav__panel-all" href="/industries.html">See all industries <span aria-hidden="true">&rarr;</span></a>
+            </div>
+          </li>
           <li><a href="#buy-back">Our Buy Back Program</a></li>
           <li><a href="#materials">Materials We Take</a></li>
         </ul>
@@ -181,6 +196,76 @@
           <div><strong>35+ yrs</strong><span>Scrap sector experience</span></div>
         </li>
       </ul>
+    </div>
+  </section>
+
+  <!-- ================= INDUSTRIES WE SERVE ================= -->
+  <section class="section section--light industries-home" id="industries">
+    <div class="wrap industries-home__grid">
+      <div class="section-head industries-home__head">
+        <span class="eyebrow">Industries we serve</span>
+        <h2>Recovery pathways built around <span class="grad">your industry.</span></h2>
+        <p class="lede">Every industry leaves different plastic behind. We design recovery, buy back and destruction programs for manufacturers, processors, brand owners and distributors. Find yours.</p>
+        <a class="btn btn--secondary" href="/industries.html">See all industries</a>
+      </div>
+      <div class="ind-acc">
+        <details class="ind-acc__item" name="industries" open>
+          <summary><span class="ind-acc__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg></span><span class="ind-acc__t">Automotive Manufacturers &amp; Suppliers</span><span class="ind-acc__x" aria-hidden="true"></span></summary>
+          <div class="ind-acc__body">
+            <p>Rejected parts, lenses, housings and moulding scrap from OEM plants and tier suppliers, recovered as PC, ABS, PMMA and nylon feedstock.</p>
+            <ul class="chips"><li>PC</li><li>ABS</li><li>PMMA</li><li>Nylon PA6 / PA66</li><li>PP / HDPE</li></ul>
+            <a class="ind-acc__more" href="/industries/automotive.html">Explore automotive <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </details>
+        <details class="ind-acc__item" name="industries">
+          <summary><span class="ind-acc__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><path d="m3.3 7 7.7 4.7a2 2 0 0 0 2 0L20.7 7"/><path d="m7.5 4.27 9 5.15"/></svg></span><span class="ind-acc__t">Consumer Goods &amp; Personal Care</span><span class="ind-acc__x" aria-hidden="true"></span></summary>
+          <div class="ind-acc__body">
+            <p>LDPE and fiber mixes, rejected product and packaging from consumer goods lines, including closed-loop programs that turn scrap into new products.</p>
+            <ul class="chips"><li>LDPE / Fiber</li><li>HDPE / LDPE</li><li>PP / HDPE</li></ul>
+            <a class="ind-acc__more" href="/industries/consumer-goods.html">Explore this industry <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </details>
+        <details class="ind-acc__item" name="industries">
+          <summary><span class="ind-acc__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2h8"/><path d="M9 2v2.8a4 4 0 0 1-.67 2.2l-.66 1A4 4 0 0 0 7 10.2V20a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-9.8a4 4 0 0 0-.67-2.2l-.66-1A4 4 0 0 1 15 4.8V2"/><path d="M7 15a6.5 6.5 0 0 1 5 0 6.5 6.5 0 0 0 5 0"/></svg></span><span class="ind-acc__t">Food, Beverage &amp; Packaging</span><span class="ind-acc__x" aria-hidden="true"></span></summary>
+          <div class="ind-acc__body">
+            <p>Off-spec bottles, closures, containers and clean film from packaging and filling lines, baled and reclaimed for reprocessing.</p>
+            <ul class="chips"><li>PP / HDPE</li><li>HDPE / LDPE</li><li>PET</li></ul>
+            <a class="ind-acc__more" href="/industries/food-beverage-packaging.html">Explore this industry <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </details>
+        <details class="ind-acc__item" name="industries">
+          <summary><span class="ind-acc__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 20a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V8l-7 5V8l-7 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M17 18h1M12 18h1M7 18h1"/></svg></span><span class="ind-acc__t">Plastics Processors &amp; Moulders</span><span class="ind-acc__x" aria-hidden="true"></span></summary>
+          <div class="ind-acc__body">
+            <p>Purgings, regrind, off-spec resin and rejected parts from injection moulding, extrusion, blow moulding and thermoforming.</p>
+            <ul class="chips"><li>Nylon PA6 / PA66</li><li>HDPE / LDPE</li><li>PC / ABS / PMMA</li><li>PP</li></ul>
+            <a class="ind-acc__more" href="/industries/plastics-processing.html">Explore this industry <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </details>
+        <details class="ind-acc__item" name="industries">
+          <summary><span class="ind-acc__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M6 12c0-1.7.7-3.2 1.8-4.2"/><circle cx="12" cy="12" r="2"/><path d="M18 12c0 1.7-.7 3.2-1.8 4.2"/></svg></span><span class="ind-acc__t">Electronics &amp; Media</span><span class="ind-acc__x" aria-hidden="true"></span></summary>
+          <div class="ind-acc__body">
+            <p>Obsolete discs, cases, casings and moulded housings, destroyed securely and recovered as PET and polycarbonate.</p>
+            <ul class="chips"><li>PET / PC</li><li>PC / ABS</li><li>Secure destruction</li></ul>
+            <a class="ind-acc__more" href="/industries/electronics-media.html">Explore this industry <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </details>
+        <details class="ind-acc__item" name="industries">
+          <summary><span class="ind-acc__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg></span><span class="ind-acc__t">Retail &amp; Brand Owners</span><span class="ind-acc__x" aria-hidden="true"></span></summary>
+          <div class="ind-acc__body">
+            <p>Recalled, returned, surplus and discontinued plastic products, destroyed in an environmentally friendly way and recovered rather than landfilled.</p>
+            <ul class="chips"><li>Product destruction</li><li>Rigid plastics</li><li>Packaging</li></ul>
+            <a class="ind-acc__more" href="/industries/retail-brand-owners.html">Explore this industry <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </details>
+        <details class="ind-acc__item" name="industries">
+          <summary><span class="ind-acc__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 8.35V20a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8.35A2 2 0 0 1 3.26 6.5l8-3.2a2 2 0 0 1 1.48 0l8 3.2A2 2 0 0 1 22 8.35Z"/><path d="M6 18h12M6 14h12"/><path d="M6 22V10h12v12"/></svg></span><span class="ind-acc__t">Warehousing &amp; Distribution</span><span class="ind-acc__x" aria-hidden="true"></span></summary>
+          <div class="ind-acc__body">
+            <p>Stretch film, shrink wrap, damaged plastic pallets, totes and strapping from distribution centres and logistics operations.</p>
+            <ul class="chips"><li>HDPE / LDPE</li><li>PP / HDPE</li></ul>
+            <a class="ind-acc__more" href="/industries/warehousing-distribution.html">Explore this industry <span aria-hidden="true">&rarr;</span></a>
+          </div>
+        </details>
+      </div>
     </div>
   </section>
 
@@ -448,6 +533,7 @@
         <h4>What we do</h4>
         <ul>
           <li><a href="#services">Our Services</a></li>
+          <li><a href="/industries.html">Industries We Serve</a></li>
           <li><a href="#case-study">Case Study</a></li>
           <li><a href="#buy-back">Our Buy Back Program</a></li>
           <li><a href="#materials">Materials We Take</a></li>
@@ -483,7 +569,7 @@
   </div>
 </footer>
 
-<script src="assets/js/main.js?v=5"></script>
+<script src="assets/js/main.js?v=6"></script>
 <!-- Start of HubSpot Embed Code -->
 <script type="text/javascript" id="hs-script-loader" async defer src="//js-na3.hs-scripts.com/343635070.js"></script>
 <!-- End of HubSpot Embed Code -->

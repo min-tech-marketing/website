@@ -2,6 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://www.min-tech.ca/</loc><lastmod>2026-11-04</lastmod><priority>1.0</priority></url>
   <url><loc>https://www.min-tech.ca/about</loc><lastmod>2026-11-04</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.min-tech.ca/industries</loc><lastmod>2026-12-03</lastmod><priority>0.8</priority></url>
+  <url><loc>https://www.min-tech.ca/industries/automotive</loc><lastmod>2026-12-03</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.min-tech.ca/industries/consumer-goods</loc><lastmod>2026-12-03</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.min-tech.ca/industries/food-beverage-packaging</loc><lastmod>2026-12-03</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.min-tech.ca/industries/plastics-processing</loc><lastmod>2026-12-03</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.min-tech.ca/industries/electronics-media</loc><lastmod>2026-12-03</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.min-tech.ca/industries/retail-brand-owners</loc><lastmod>2026-12-03</lastmod><priority>0.7</priority></url>
+  <url><loc>https://www.min-tech.ca/industries/warehousing-distribution</loc><lastmod>2026-12-03</lastmod><priority>0.7</priority></url>
   <url><loc>https://www.min-tech.ca/privacy-policy</loc><lastmod>2026-11-04</lastmod><priority>0.3</priority></url>
   <url><loc>https://www.min-tech.ca/terms-of-use</loc><lastmod>2026-11-04</lastmod><priority>0.3</priority></url>
   <url><loc>https://www.min-tech.ca/trademark-usage-policy</loc><lastmod>2026-11-04</lastmod><priority>0.3</priority></url>
