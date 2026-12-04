@@ -138,7 +138,7 @@
   observer.observe(panel);
 })();
 
-/* Industries Served dropdown: opens on hover on desktop (CSS), and on click everywhere for touch and keyboard */
+/* Industries We Serve dropdown: opens on hover on desktop (CSS), and on click everywhere for touch and keyboard */
 (function () {
   var drop = document.querySelector('.nav__drop');
   if (!drop) return;
