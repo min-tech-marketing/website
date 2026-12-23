@@ -139,6 +139,15 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .stat-row dd { margin: 4px 0 0; font-size: .846rem; color: var(--on-dark-muted); }
 .page-hero { padding: calc(var(--header-h-lg) + clamp(48px, 7vw, 96px)) 0 clamp(56px, 7vw, 88px); }
 .page-hero h1 { max-width: 900px; font-size: clamp(2.256rem, 5.64vw, 4.324rem); line-height: 1.04; letter-spacing: -.045em; margin-bottom: 22px; }
+/* Small qualifier beside a stat, e.g. "~2hrs (or less)", kept on the stat's line */
+.highlight strong { white-space: nowrap; }
+.highlight strong small { font-size: .5em; font-weight: 700; letter-spacing: -.01em; }
+/* Three boxes side by side on a narrow desktop: tighter padding and a smaller icon leave room for the stat */
+@media (min-width: 961px) and (max-width: 1199px) {
+  .highlight { padding: 24px 22px; gap: 16px; }
+  .highlight__icon { width: 60px; height: 60px; border-radius: 18px; }
+  .highlight__icon svg { width: 32px; height: 32px; }
+}
 @media (max-width: 960px) { .highlights { grid-template-columns: 1fr; max-width: 520px; } }
 @media (max-width: 720px) {
   .hero__media { inset: 0; opacity: .25; -webkit-mask: none; mask: none; }
